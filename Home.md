@@ -1,1 +1,1 @@
-![](http://www.fundayoutdoormovies.com/wp-content/uploads/2014/05/popcorn.jpg)Welcome to the test wiki!
+![Movies](https://1.bp.blogspot.com/-UZVldcpfw4A/VrRHeCjJZBI/AAAAAAAAGus/vSxEDVSXa-Q/s1600/orangeblue.jpg)![](http://www.fundayoutdoormovies.com/wp-content/uploads/2014/05/popcorn.jpg)Welcome to the test wiki!
